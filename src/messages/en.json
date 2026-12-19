@@ -530,5 +530,16 @@
       "eyebrows": "Eyebrows",
       "lips": "Lips"
     }
+  },
+  "HolidayNotice": {
+    "title": "Holiday Opening Times",
+    "closeLabel": "Hinweis schließen",
+    "note": "We are back from the 7th of January",
+    "dates": [
+      { "label": "24.12. – 27.12.", "hours": "Closed" },
+      { "label": "28.12. – 29.12.", "hours": "12:00 – 18:00" },
+      { "label": "30.12. – 07.01.", "hours": "Closed" },
+      { "label": "07.01.", "hours": "Regular" }
+    ]
   }
 }

@@ -3,11 +3,10 @@
 import { cn } from "@/lib/utils";
 import { DetailedHTMLProps, ImgHTMLAttributes } from "react";
 
-interface ImageCardProps
-  extends DetailedHTMLProps<
-    ImgHTMLAttributes<HTMLImageElement>,
-    HTMLImageElement
-  > {
+interface ImageCardProps extends DetailedHTMLProps<
+  ImgHTMLAttributes<HTMLImageElement>,
+  HTMLImageElement
+> {
   showHoverEffect?: boolean;
   fill?: boolean;
   priority?: boolean;
@@ -19,6 +18,8 @@ const ImageCard = ({
   className,
   alt = "Image from Anker Tattoo & Piercing Studio",
   fill,
+  priority = false,
+  sizes,
   src,
   ...props
 }: ImageCardProps): React.JSX.Element => {
@@ -33,12 +34,15 @@ const ImageCard = ({
         {...props}
         src={src}
         alt={alt}
+        sizes={sizes}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : undefined}
+        decoding="async"
         className={cn(
           "transition-transform duration-300 ease-in-out group-hover:scale-110",
           fill ? "absolute inset-0 w-full h-full object-cover" : "h-auto",
           className,
         )}
-        loading="lazy"
       />
       {showHoverEffect && (
         <div
