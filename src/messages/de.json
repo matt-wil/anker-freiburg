@@ -532,5 +532,16 @@
       "eyebrows": "Augenbrauen",
       "lips": "Lippen"
     }
+  },
+  "HolidayNotice": {
+    "title": "Feiertagsöffnungszeiten",
+    "closeLabel": "Hinweis schließen",
+    "note": "Ab dem 7. Januar gelten wieder unsere regulären Zeiten.",
+    "dates": [
+      { "label": "24.12. – 27.12.", "hours": "Geschlossen" },
+      { "label": "28.12. – 29.12.", "hours": "12:00 – 18:00" },
+      { "label": "30.12. – 07.01.", "hours": "Geschlossen" },
+      { "label": "07.01.", "hours": "Regulär" }
+    ]
   }
 }
